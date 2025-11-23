@@ -1,0 +1,23 @@
+// Original array
+const nums = [10, 3, 2, 20, 13, 21];
+
+// 1. Use filter to remove odd numbers (keep even numbers)
+const evenNums = nums.filter(num => num % 2 === 0);
+console.log("Even numbers (filter):", evenNums); // [10, 2, 20]
+
+// 2. Use map to transform even numbers (e.g., double them)
+const doubledEven = evenNums.map(num => num * 2);
+console.log("Doubled even numbers (map):", doubledEven); // [20, 4, 40]
+
+// 3. Use reduce to find the sum of all elements
+const sum = nums.reduce((acc, curr) => acc + curr, 0);
+console.log("Sum of all numbers (reduce):", sum); // 69
+
+// 4. Use sort to arrange elements in descending order
+const sortedDesc = [...nums].sort((a, b) => b - a);
+console.log("Sorted descending (sort):", sortedDesc); // [21, 20, 13, 10, 3, 2]
+
+// Even numbers (filter): [10, 2, 20]
+// Doubled even numbers (map): [20, 4, 40]
+// Sum of all numbers (reduce): 69
+// Sorted descending (sort): [21, 20, 13, 10, 3, 2]
